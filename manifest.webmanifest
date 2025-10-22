@@ -1,0 +1,12 @@
+{
+  "name": "A story of game of no game",
+  "short_name": "A story of game of no game",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
